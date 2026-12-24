@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--
+  MIT License
+
+  Copyright (c) 2026 Mark Kolich
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+  js/cde-data.js, which build.py inlines into index.html, is third-party
+  material from the Common Desktop Environment and stays under the LGPL;
+  see LICENSE.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>c200 - HP Visualize C200 / HP-UX 11.11 CDE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/cde.css">
+</head>
+<body>
+<div id="monitor">
+  <div id="screen" class="cur-arrow">
+    <!-- Text console used for firmware, kernel boot, shutdown and command line login -->
+    <div id="console" hidden></div>
+    <!-- dtlogin -->
+    <div id="login" hidden></div>
+    <!-- The desktop: backdrop, minimized icons, windows -->
+    <div id="desktop" hidden>
+      <div id="backdrop"></div>
+      <div id="icons"></div>
+      <div id="windows"></div>
+      <div id="frontpanel"></div>
+    </div>
+    <!-- Popup menus, drag outlines, screen saver, lock -->
+    <div id="overlay"></div>
+    <div id="crt"></div>
+  </div>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/cde-data.js"></script>
+<script src="js/palettes.js"></script>
+<script src="js/fs.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/wm.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/term.js"></script>
+<script src="js/apps/terminal.js"></script>
+<script src="js/apps/filemanager.js"></script>
+<script src="js/apps/editor.js"></script>
+<script src="js/apps/calculator.js"></script>
+<script src="js/apps/calendar.js"></script>
+<script src="js/apps/style.js"></script>
+<script src="js/apps/clock.js"></script>
+<script src="js/apps/help.js"></script>
+<script src="js/apps/mail.js"></script>
+<script src="js/apps/misc.js"></script>
+<script src="js/frontpanel.js"></script>
+<script src="js/session.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
